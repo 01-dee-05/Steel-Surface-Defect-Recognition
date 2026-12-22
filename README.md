@@ -151,3 +151,5 @@ What this run suggests (to be confirmed by the full protocol):
 
 * Dataset: K. Song and Y. Yan, "A noise robust method based on completed local binary patterns for hot-rolled steel strip surface defects", *Applied Surface Science*, 285, 858-864, 2013. The dataset belongs to its providers; see `data/README.md`. It is not redistributed here, except a few example images (`app/samples/`, figures).
 * Code: MIT licence (`LICENSE`). Cite this repository with `CITATION.cff` or the Zenodo DOI above.
+#   S t e e l - S u r f a c e - D e f e c t - R e c o g n i t i o n  
+ 
